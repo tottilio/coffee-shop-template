@@ -32,9 +32,9 @@ export default function Location() {
                     </div>
 
                     <div className="p-6 rounded-2xl bg-stone-50">
-                        <h3 className="font-bold text-xl">Order</h3>
+                        <h3 className="font-bold text-xl">Social media</h3>
                         <a href={business.orderUrl} className="text-black underline mt-2 block">
-                            Order online
+                            Instagram
                         </a>
                     </div>
                 </div>

@@ -5,7 +5,7 @@ export default function Hero() {
         <section
             className="min-h-[90vh] bg-cover bg-center relative"
             style={{
-                backgroundImage: "url('/images/coffeee.png')",
+                backgroundImage: "url('/images/Coffeee.png')",
             }}
         >
             <div className="absolute inset-0 bg-black/50" />
